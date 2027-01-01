@@ -1,0 +1,3 @@
+The object is a nail. ['Yes.'] [0.24, 0.167]
+banana ['Yes.'] [0.0, 0.0]
+No ['No.'] [0.0, 0.8]
